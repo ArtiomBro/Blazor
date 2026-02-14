@@ -1,0 +1,7 @@
+wwwroot\app.css
+wwwroot\bootstrap\bootstrap.min.css
+wwwroot\bootstrap\bootstrap.min.css.map
+wwwroot\bootstrap\CSS\Karta.css
+wwwroot\bootstrap\JPG\Karta.jpg
+wwwroot\bootstrap\JS\Year.js
+wwwroot\favicon.png
